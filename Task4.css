@@ -1,0 +1,111 @@
+/* 1. Basic selectors */
+* {
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 20px;
+  background-color: #f5f5f5;
+}
+
+p {
+  color: #1a237e;
+  background-color: #e8eaf6;
+  padding: 6px;
+}
+
+.highlight {
+  color: #ffffff;
+  background-color: #e65100;
+}
+
+#special {
+  color: #ffffff;
+  background-color: #2e7d32;
+  font-weight: bold;
+}
+
+h4, h5 {
+  color: #ffffff;
+  background-color: #6a1b9a;
+  padding: 4px;
+}
+
+/* 2. Child combinator (>) */
+.parent > * {
+  border: 2px solid #455a64;
+  margin: 6px 0;
+  padding: 6px;
+}
+
+.parent > p {
+  color: #ffffff;
+  background-color: #c62828;
+}
+
+.parent > div {
+  color: #000000;
+  background-color: #ffee58;
+}
+
+/* 3. Adjacent sibling combinator (+) */
+h2 + p {
+  color: #ffffff;
+  background-color: #00838f;
+}
+
+.adjacent-zone div + div {
+  color: #ffffff;
+  background-color: #ad1457;
+}
+
+.box {
+  padding: 8px;
+  margin: 4px 0;
+  background-color: #cfd8dc;
+}
+
+/* 4. General sibling combinator (~) */
+.general-zone h2 ~ p {
+  color: #004d40;
+  background-color: #b2dfdb;
+}
+
+#main-div ~ div {
+  color: #ffffff;
+  background-color: #4527a0;
+  padding: 8px;
+  margin: 4px 0;
+}
+
+h3 ~ span {
+  color: #bf360c;
+  background-color: #ffccbc;
+  display: block;
+  padding: 4px;
+  margin: 2px 0;
+}
+
+#main-div {
+  background-color: #9e9e9e;
+  padding: 8px;
+}
+
+/* 5. Child pseudo-classes */
+.pseudo-parent div {
+  padding: 8px;
+  margin: 4px 0;
+  background-color: #eeeeee;
+  border: 1px solid #9e9e9e;
+}
+
+.pseudo-parent div:first-child {
+  color: #ffffff;
+  background-color: #1565c0;
+}
+
+.pseudo-parent div:last-child {
+  color: #ffffff;
+  background-color: #ef6c00;
+}
