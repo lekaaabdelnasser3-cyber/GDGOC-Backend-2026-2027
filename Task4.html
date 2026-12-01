@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Four - CSS Selectors &amp; Combinators</title>
+  <link rel="stylesheet" href="task4.css">
+</head>
+<body>
+
+  <h1>CSS Selectors &amp; Combinators</h1>
+
+  <!-- 1. Basic Selectors -->
+  <section>
+    <h2>1. Basic Selectors</h2>
+    <p>Element selector: every p element gets this style.</p>
+    <p class="highlight">Class selector: this paragraph uses .highlight.</p>
+    <p id="special">ID selector: this paragraph uses #special.</p>
+    <h4>Grouping selector heading</h4>
+    <h5>Grouping selector heading</h5>
+  </section>
+
+  <!-- 2. Child Combinator -->
+  <h2>2. Child Combinator ( &gt; )</h2>
+  <div class="parent">
+    <p>Direct p child of the parent div.</p>
+    <div class="child-box">Direct div child of the parent div.</div>
+    <span>Direct span child of the parent div.</span>
+    <div class="child-box">
+      Another direct div child.
+      <p>Nested p (not a direct child of .parent).</p>
+    </div>
+  </div>
+
+  <!-- 3. Adjacent Sibling Combinator -->
+  <div class="adjacent-zone">
+    <h2>3. Adjacent Sibling Combinator ( + )</h2>
+    <p>First p right after h2 (selected by h2 + p).</p>
+    <p>Second p (not selected).</p>
+    <div class="box">First div</div>
+    <div class="box">Second div, right after the first div (selected by div + div).</div>
+    <div class="box">Third div, also right after a div.</div>
+  </div>
+
+  <!-- 4. General Sibling Combinator -->
+  <div class="general-zone">
+    <h2>4. General Sibling Combinator ( ~ )</h2>
+    <p>First p after h2.</p>
+    <p>Second p after h2.</p>
+    <div id="main-div">Specific div (#main-div)</div>
+    <div>Div sibling after #main-div (1)</div>
+    <div>Div sibling after #main-div (2)</div>
+    <h3>An h3 heading</h3>
+    <span>Span after h3 (1)</span>
+    <span>Span after h3 (2)</span>
+  </div>
+
+  <!-- 5. Child Pseudo-Classes -->
+  <h2>5. Child Pseudo-Classes</h2>
+  <div class="pseudo-parent">
+    <div>Child 1 (first-child)</div>
+    <div>Child 2</div>
+    <div>Child 3</div>
+    <div>Child 4</div>
+    <div>Child 5 (last-child)</div>
+  </div>
+
+</body>
+</html>
