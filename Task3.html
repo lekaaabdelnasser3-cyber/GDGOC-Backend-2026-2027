@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration Form</title>
+</head>
+<body>
+  <h1>Registration Form</h1>
+  <form action="#" method="post" enctype="multipart/form-data">
+
+    <p>
+      <label for="fullname">Full Name:</label><br>
+      <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+    </p>
+
+    <p>
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" placeholder="example@email.com" required>
+    </p>
+
+    <p>
+      <label for="password">Password:</label><br>
+      <input type="password" id="password" name="password" placeholder="Enter your password" required>
+    </p>
+
+    <p>
+      <label for="phone">Phone Number:</label><br>
+      <input type="tel" id="phone" name="phone" placeholder="01xxxxxxxxx">
+    </p>
+
+    <p>
+      <label for="dob">Date of Birth:</label><br>
+      <input type="date" id="dob" name="dob">
+    </p>
+
+    <p>
+      Gender:<br>
+      <input type="radio" id="female" name="gender" value="female">
+      <label for="female">Female</label>
+      <input type="radio" id="male" name="gender" value="male">
+      <label for="male">Male</label>
+    </p>
+
+    <p>
+      Skills:<br>
+      <input type="checkbox" id="html" name="skills" value="html">
+      <label for="html">HTML</label>
+      <input type="checkbox" id="css" name="skills" value="css">
+      <label for="css">CSS</label>
+      <input type="checkbox" id="js" name="skills" value="javascript">
+      <label for="js">JavaScript</label>
+    </p>
+
+    <p>
+      <label for="country">Country:</label><br>
+      <select id="country" name="country">
+        <option value="">Select your country</option>
+        <option value="egypt">Egypt</option>
+        <option value="saudi">Saudi Arabia</option>
+        <option value="uae">United Arab Emirates</option>
+        <option value="other">Other</option>
+      </select>
+    </p>
+
+    <p>
+      <label for="image">Upload Image:</label><br>
+      <input type="file" id="image" name="image" accept="image/*">
+    </p>
+
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>
