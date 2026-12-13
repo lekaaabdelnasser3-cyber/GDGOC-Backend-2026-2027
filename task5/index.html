@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumen Studio | Web Design and Development</title>
+
+    <!-- Google Fonts: Poppins for titles, Open Sans for text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- External CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ========== Header and navigation ========== -->
+    <header class="site-header">
+        <div class="container header-inner clearfix">
+            <a href="#home" class="logo">Lumen<span class="logo-dot">.</span></a>
+
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ========== Section one: hero ========== -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">Websites that look good and work hard</h1>
+            <p class="hero-text">We are a small studio that designs and builds fast, clean websites for people who care about the details.</p>
+            <a href="#services" class="btn btn-primary">Get Started</a>
+        </div>
+    </section>
+
+    <!-- ========== Section two: about us ========== -->
+    <section class="about" id="about">
+        <div class="container clearfix">
+            <img src="images/about.jpg" alt="A designer working on a laptop" class="about-image">
+
+            <div class="about-card">
+                <h2 class="section-title">About Us</h2>
+                <p class="about-text">Lumen is a web studio built on one simple idea: a website should be easy to use and easy to trust. We plan the page, write the code and test it on a real phone before anything goes live.</p>
+                <p class="about-text">Every project is small enough that you always talk to the person building it. No long chains, no surprises in the bill.</p>
+                <a href="#contact" class="btn btn-outline">Read More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== Section three: services ========== -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title section-title-center">Our Services</h2>
+            <p class="section-subtitle">Three things we do well, and only three.</p>
+
+            <div class="services-row clearfix">
+
+                <div class="service-card">
+                    <img src="images/service-web.jpg" alt="A laptop showing a page being coded" class="service-image">
+                    <h3 class="service-title">Web Development</h3>
+                    <p class="service-text">Clean HTML, CSS and JavaScript, turned into a fast page that works on every screen size.</p>
+                    <a href="#contact" class="btn btn-small">Learn More</a>
+                </div>
+
+                <div class="service-card">
+                    <img src="images/service-design.jpg" alt="A laptop on a table with a notebook and coffee" class="service-image">
+                    <h3 class="service-title">UI and UX Design</h3>
+                    <p class="service-text">Simple layouts, clear buttons and a colour palette that stays the same from the first page to the last.</p>
+                    <a href="#contact" class="btn btn-small">Learn More</a>
+                </div>
+
+                <div class="service-card">
+                    <img src="images/service-growth.jpg" alt="A desk with a tablet, keyboard and phone" class="service-image">
+                    <h3 class="service-title">SEO and Growth</h3>
+                    <p class="service-text">Good titles, real page speed numbers and a plan for what to improve after the site is online.</p>
+                    <a href="#contact" class="btn btn-small">Learn More</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== Section four: contact ========== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title section-title-center">Contact Us</h2>
+            <p class="section-subtitle">Tell us about your project and we will reply within one working day.</p>
+
+            <form class="contact-form" action="#" method="post">
+
+                <label class="form-label" for="full-name">Full Name</label>
+                <input class="form-input" type="text" id="full-name" name="full-name" placeholder="Your full name" required>
+
+                <label class="form-label" for="email">Email</label>
+                <input class="form-input" type="email" id="email" name="email" placeholder="you@example.com" required>
+
+                <label class="form-label" for="phone">Phone Number</label>
+                <input class="form-input" type="tel" id="phone" name="phone" placeholder="+20 100 000 0000">
+
+                <label class="form-label" for="subject">Subject</label>
+                <input class="form-input" type="text" id="subject" name="subject" placeholder="What do you need?">
+
+                <label class="form-label" for="message">Message</label>
+                <textarea class="form-input form-textarea" id="message" name="message" placeholder="Write your message here" required></textarea>
+
+                <button class="btn btn-primary btn-submit" type="submit">Submit</button>
+
+            </form>
+        </div>
+    </section>
+
+    <!-- ========== Footer ========== -->
+    <footer class="site-footer">
+        <div class="container">
+            <p class="footer-logo">Lumen<span class="logo-dot">.</span></p>
+            <p class="footer-text">&copy; 2026 Lumen Studio. All rights reserved.</p>
+
+            <ul class="social-list">
+                <li class="social-item"><a href="https://www.facebook.com" class="social-link" target="_blank" rel="noopener">Facebook</a></li>
+                <li class="social-item"><a href="https://www.instagram.com" class="social-link" target="_blank" rel="noopener">Instagram</a></li>
+                <li class="social-item"><a href="https://www.linkedin.com" class="social-link" target="_blank" rel="noopener">LinkedIn</a></li>
+            </ul>
+        </div>
+    </footer>
+
+</body>
+
+</html>
